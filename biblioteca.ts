@@ -28,3 +28,7 @@ let prestamosActivos = 0;
 
 */
 
+function buscarLibro(titulo: string): Libro | undefined {
+  return libros.find(libro => libro.titulo.toLowerCase() === titulo.toLowerCase());
+}
+
