@@ -4,7 +4,7 @@ interface Libro {
   autor: string;
   disponible: boolean;
 }
-
+// Mas comentarios de prueba
 const LIMITE_PRESTAMOS = 3;
 
 const libros: Libro[] = [
