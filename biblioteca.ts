@@ -17,7 +17,7 @@ let prestamosActivos = 0;
 
 // Función para implementar prestarlibro()
 function prestarLibro(id: number) {
-  const libro = libros.find() => libro.id === id);
+  const libro = libros.find((lib) => lib.id === id);
   if (libro && libro.disponible && prestamosActivos < LIMITE_PRESTAMOS) {
     libro.disponible = false;
     prestamosActivos++;
