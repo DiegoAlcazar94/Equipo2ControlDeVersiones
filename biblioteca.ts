@@ -4,6 +4,7 @@ interface Libro {
   autor: string;
   disponible: boolean;
 }
+//Me comeis las pelotillas
 
 const LIMITE_PRESTAMOS = 3;
 
