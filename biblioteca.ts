@@ -27,3 +27,22 @@ let prestamosActivos = 0;
 - Diego Alcázar Montar proyecto
 
 */
+// ALUMNO 4: Devolver un libro
+function devolverLibro(id: number): void {
+    const libro = libros.find(libro => libro.id === id);
+
+    if (!libro) {
+        console.log("El libro no existe");
+        return;
+    }
+
+    if (libro.disponible) {
+        console.log("El libro no está prestado");
+        return;
+    }
+
+    libro.disponible = true;
+    prestamosActivos--;
+
+    console.log("Libro devuelto correctamente");
+}
