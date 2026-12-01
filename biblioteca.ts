@@ -14,8 +14,13 @@ const libros: Libro[] = [
 ];
 
 let prestamosActivos = 0;
-
-
+// Mi funcion para mostrar los libros funcion funcionisima
+function mostrarLibros(): void {
+  for (const libro of libros) {
+  const estado = libro.disponible ? "Disponible" : "Prestado";
+  console.log(`${libro.titulo} de ${libro.autor} → ${estado}`);
+}
+}
 //Quien hace que.
 
 /*
