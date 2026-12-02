@@ -2,6 +2,7 @@ interface Libro {
   id: number;
   titulo: string;
   autor: string;
+  categoria?: string;
   disponible: boolean;
 }
 // Mas comentarios de prueba
@@ -14,6 +15,19 @@ const libros: Libro[] = [
 ];
 
 let prestamosActivos = 0;
+
+function agregarLibro(titulo: string, autor: string, categoria: string): Libro {
+  const nuevoLibro: Libro = {
+    id: Math.max(0, ...libros.map((libro) => libro.id)) + 1,
+    titulo,
+    autor,
+    categoria,
+    disponible: true
+  };
+
+  libros.push(nuevoLibro);
+  return nuevoLibro;
+}
 
 // Función para implementar prestarlibro()
 function prestarLibro(id: number) {
@@ -36,7 +50,7 @@ function mostrarEstadoPrestamos(): void {
 function ejecutarPruebasBiblioteca(): void {
   console.log("--- Estado inicial ---");
   mostrarEstadoPrestamos();
-
+}
 //Quien hace que.
 
 /*
