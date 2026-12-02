@@ -13,18 +13,32 @@ const libros: Libro[] = [
   { id: 3, titulo: "1984", autor: "George Orwell", disponible: false }
 ];
 
-let prestamosActivos = 0;
+let prestamos = 0;
 
-// Función para implementar prestarlibro()
-function prestarLibro(id: number) {
-  const libro = libros.find((lib) => lib.id === id);
-  if (libro && libro.disponible && prestamosActivos < LIMITE_PRESTAMOS) {
+function prestarLibro(id: number): void {
+
+    // Buscar el libro por ID
+    let libro = libros.find(libro => libro.id === id);
+
+    if (!libro) {
+        console.log("El libro no existe");
+        return;
+    }
+
+    if (!libro.disponible) {
+        console.log("El libro no está disponible");
+        return;
+    }
+
+    if (prestamos >= LIMITE_PRESTAMOS) {
+        console.log("Se ha alcanzado el límite de préstamos");
+        return;
+    }
+
     libro.disponible = false;
-    prestamosActivos++;
-    console.log(`Libro prestado: ${libro.titulo}`);
-  } else {
-    console.log("No se puede prestar el libro.");
-  }
+    prestamos++;
+
+    console.log("Libro prestado correctamente");
 }
 
 //Quien hace que.
