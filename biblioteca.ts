@@ -20,6 +20,7 @@ function mostrarLibros(): void {
   const estado = libro.disponible ? "Disponible" : "Prestado";
   console.log(`${libro.titulo} de ${libro.autor} → ${estado}`);
 }
+
 }
 //Quien hace que.
 
