@@ -38,3 +38,8 @@ function prestarLibro(id: number) {
 - Diego Alcázar Montar proyecto
 
 */
+
+function buscarLibro(titulo: string): Libro | undefined {
+  return libros.find(libro => libro.titulo.toLowerCase() === titulo.toLowerCase());
+}
+
