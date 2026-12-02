@@ -44,13 +44,13 @@ function prestarLibro(id: number): void {
 //Función montaje y pruebas
 
 function mostrarEstadoPrestamos(): void {
-  console.log(`Préstamos activos: ${prestamosActivos} / ${LIMITE_PRESTAMOS}`);
+  console.log(`Préstamos activos: ${prestamos} / ${LIMITE_PRESTAMOS}`);
 }
 
 function ejecutarPruebasBiblioteca(): void {
   console.log("--- Estado inicial ---");
   mostrarEstadoPrestamos();
-
+}
 //Quien hace que.
 
 /*
