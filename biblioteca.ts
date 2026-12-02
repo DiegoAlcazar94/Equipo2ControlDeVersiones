@@ -15,7 +15,27 @@ const libros: Libro[] = [
 
 let prestamosActivos = 0;
 
+// Función para implementar prestarlibro()
+function prestarLibro(id: number) {
+  const libro = libros.find((lib) => lib.id === id);
+  if (libro && libro.disponible && prestamosActivos < LIMITE_PRESTAMOS) {
+    libro.disponible = false;
+    prestamosActivos++;
+    console.log(`Libro prestado: ${libro.titulo}`);
+  } else {
+    console.log("No se puede prestar el libro.");
+  }
+}
+//Función montaje y pruebas
 
+function mostrarEstadoPrestamos(): void {
+  console.log(`Préstamos activos: ${prestamosActivos} / ${LIMITE_PRESTAMOS}`);
+}
+
+function ejecutarPruebasBiblioteca(): void {
+  console.log("--- Estado inicial ---");
+  mostrarEstadoPrestamos();
+}
 //Quien hace que.
 
 /*
