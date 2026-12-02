@@ -4,7 +4,7 @@ interface Libro {
   autor: string;
   disponible: boolean;
 }
-
+// Mas comentarios de prueba
 const LIMITE_PRESTAMOS = 3;
 
 const libros: Libro[] = [
@@ -27,15 +27,25 @@ function prestarLibro(id: number) {
   }
 }
 
+//Función montaje y pruebas
+
+function mostrarEstadoPrestamos(): void {
+  console.log(`Préstamos activos: ${prestamosActivos} / ${LIMITE_PRESTAMOS}`);
+}
+
+function ejecutarPruebasBiblioteca(): void {
+  console.log("--- Estado inicial ---");
+  mostrarEstadoPrestamos();
+
 //Quien hace que.
 
 /*
 
-- Cesar Moya Mostrar libros
-- Hector Alabau Buscar libros
-- Toño Álvarez Prestar libros
-- Joel Gómez Devolver libros
-- Diego Alcázar Montar proyecto
+- Cesar Moya Alumno 3
+- Hector Alabau Alumno 1
+- Toño Álvarez Alumno 2
+- Joel Gómez Alumno 4
+- Diego Alcázar Alumno 5
 
 */
 
