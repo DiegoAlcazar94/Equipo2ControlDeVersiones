@@ -35,6 +35,7 @@ function agregarLibro(titulo: string, autor: string, categoria: string): Libro {
   };
 
   libros.push(nuevoLibro);
+  console.log(`Libro añadido correctamente: ${nuevoLibro.titulo}`);
   return nuevoLibro;
 }
 
