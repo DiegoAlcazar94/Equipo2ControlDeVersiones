@@ -69,7 +69,8 @@ function devolverLibro(id: number): void {
     }
 
     libro.disponible = true;
-    prestamosActivos--; 
+    prestamosActivos--;
 
-    console.log("Libro devuelto correctamente");
+    console.log(`Libro devuelto: ${libro.titulo}`);
+    console.log(`Préstamos activos: ${prestamosActivos}`);
 }
