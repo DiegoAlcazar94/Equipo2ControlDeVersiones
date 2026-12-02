@@ -17,6 +17,15 @@ const libros: Libro[] = [
 let prestamosActivos = 0;
 
 function agregarLibro(titulo: string, autor: string, categoria: string): Libro {
+  const tituloNormalizado = titulo.trim().toLocaleLowerCase();
+  const libroExistente = libros.find(
+    (libro) => libro.titulo.trim().toLocaleLowerCase() === tituloNormalizado
+  );
+
+  if (libroExistente) {
+    throw new Error(`Ya existe un libro con el título "${libroExistente.titulo}".`);
+  }
+
   const nuevoLibro: Libro = {
     id: Math.max(0, ...libros.map((libro) => libro.id)) + 1,
     titulo,
