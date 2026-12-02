@@ -4,7 +4,7 @@ interface Libro {
   autor: string;
   disponible: boolean;
 }
-
+// Mas comentarios de prueba
 const LIMITE_PRESTAMOS = 3;
 
 const libros: Libro[] = [
@@ -14,22 +14,21 @@ const libros: Libro[] = [
 ];
 
 let prestamosActivos = 0;
-// Mi funcion para mostrar los libros funcion funcionisima
-function mostrarLibros(): void {
-  for (const libro of libros) {
-  const estado = libro.disponible ? "Disponible" : "Prestado";
-  console.log(`${libro.titulo} de ${libro.autor} → ${estado}`);
-}
 
-}
+
 //Quien hace que.
 
 /*
 
-- Cesar Moya Mostrar libros
-- Hector Alabau Buscar libros
-- Toño Álvarez Prestar libros
-- Joel Gómez Devolver libros
-- Diego Alcázar Montar proyecto
+- Cesar Moya Alumno 3
+- Hector Alabau Alumno 1
+- Toño Álvarez Alumno 2
+- Joel Gómez Alumno 4
+- Diego Alcázar Alumno 5
 
 */
+
+function buscarLibro(titulo: string): Libro | undefined {
+  return libros.find(libro => libro.titulo.toLowerCase() === titulo.toLowerCase());
+}
+
