@@ -41,10 +41,10 @@ function ejecutarPruebasBiblioteca(): void {
 
 /*
 
-- Cesar Moya Mostrar libros
-- Hector Alabau Buscar libros
-- Toño Álvarez Prestar libros
-- Joel Gómez Devolver libros
-- Diego Alcázar Montar proyecto
+- Cesar Moya Alumno 3
+- Hector Alabau Alumno 1
+- Toño Álvarez Alumno 2
+- Joel Gómez Alumno 4
+- Diego Alcázar Alumno 5
 
 */
