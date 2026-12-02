@@ -26,7 +26,6 @@ function prestarLibro(id: number) {
     console.log("No se puede prestar el libro.");
   }
 }
-
 //Función montaje y pruebas
 
 function mostrarEstadoPrestamos(): void {
@@ -36,7 +35,7 @@ function mostrarEstadoPrestamos(): void {
 function ejecutarPruebasBiblioteca(): void {
   console.log("--- Estado inicial ---");
   mostrarEstadoPrestamos();
-
+}
 //Quien hace que.
 
 /*
