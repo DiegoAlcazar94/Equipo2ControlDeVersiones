@@ -42,7 +42,7 @@ function devolverLibro(id: number): void {
     }
 
     libro.disponible = true;
-    prestamosActivos--;
+    prestamosActivos--; 
 
     console.log("Libro devuelto correctamente");
 }
